@@ -11,7 +11,7 @@ This project is designed as a **Final Year Project** with advanced features like
 ### 🔐 Authentication
 
 * Secure Login System
-* Role-based access (Admin / Staff)
+
 
 ### 📋 Dashboard
 
