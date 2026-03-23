@@ -1,0 +1,68 @@
+show databases;
+
+CREATE DATABASE rms;
+
+USE rms;
+
+CREATE TABLE users(
+id INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(50),
+password VARCHAR(50),
+role VARCHAR(20)
+);
+
+INSERT INTO users(username,password,role)
+VALUES("admin","admin123","admin");
+
+
+
+
+CREATE TABLE orders(
+order_id INT AUTO_INCREMENT PRIMARY KEY,
+table_no INT,
+total DOUBLE,
+order_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE order_items(
+id INT AUTO_INCREMENT PRIMARY KEY,
+order_id INT,
+item_name VARCHAR(100),
+quantity INT,
+price DOUBLE
+);
+
+CREATE TABLE menu_items(
+id INT AUTO_INCREMENT PRIMARY KEY,
+item_name VARCHAR(100),
+price DOUBLE,
+category VARCHAR(50)
+);
+
+CREATE TABLE inventory(
+id INT AUTO_INCREMENT PRIMARY KEY,
+item_name VARCHAR(100),
+quantity INT,
+price DOUBLE
+);
+
+CREATE TABLE table_reservation(
+id INT AUTO_INCREMENT PRIMARY KEY,
+customer_name VARCHAR(100),
+table_no INT,
+date VARCHAR(50),
+time VARCHAR(50)
+);
+
+CREATE TABLE orders(
+id INT AUTO_INCREMENT PRIMARY KEY,
+item_name VARCHAR(100),
+quantity INT,
+total DOUBLE,
+date DATE
+);
+
+
+
+
+
