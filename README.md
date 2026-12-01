@@ -178,7 +178,7 @@ src/
 
 ## 👨‍💻 Author
 
-**Ankit Thompson**
+**Cryptic989**
 
 ---
 
